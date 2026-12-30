@@ -1,17 +1,17 @@
 {
  "farmacie/farmacie.csv": {
-  "sha256": "df65df508340677df873b5c6887cbe557c1ab39f91664b632c9b4555f76eb3b6",
-  "file_originale": "FRM_FARMA_5_20261222.csv",
+  "sha256": "86b098f25aeaf87633fa50f1a4badf6895e6f42cbbc5b9cf38b072efe723f7c6",
+  "file_originale": "FRM_FARMA_5_20261229.csv",
   "dataset": "Farmacie",
-  "righe": 59464,
-  "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_FARMA_5_20261222.csv"
+  "righe": 59472,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_FARMA_5_20261229.csv"
  },
  "parafarmacie/parafarmacie.csv": {
-  "sha256": "d123cb7ccfc1d48a1bb92d4b1d5ab77540c51b8a8e81fda77732547b1fdeaf4c",
-  "file_originale": "FRM_PFARMA_7_20261221.csv",
+  "sha256": "8e4143cdab4f293fcc8187a424b62f2af96bda0ce2427e63fc4e9222734041a4",
+  "file_originale": "FRM_PFARMA_7_20261229.csv",
   "dataset": "Parafarmacie",
-  "righe": 13949,
-  "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_PFARMA_7_20261221.csv"
+  "righe": 13953,
+  "url": "https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_PFARMA_7_20261229.csv"
  },
  "posti_letto_stabilimento/C_17_dataset_115_0_upFile.csv": {
   "sha256": "bf16be1197b79cde6c931924427ba467a4a9a0dbdfe64119437fd83991851d34",
